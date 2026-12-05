@@ -1,0 +1,16 @@
+{
+  "name": "MH Bespoke Tailor — Home Service Custom Jas Pria",
+  "short_name": "MH Tailor",
+  "description": "Jasa home service pembuatan dan custom jas pria bespoke di Jakarta.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#d4af37",
+  "icons": [
+    {
+      "src": "/images/logo-mich.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}
