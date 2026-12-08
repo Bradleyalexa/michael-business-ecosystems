@@ -29,6 +29,12 @@ export const softwareHouseArticles: Article[] = [
     category: "Strategi Digital",
     slug: "website-company-profile-vs-custom-web-app",
   },
+  {
+    id: "4", title: "Checklist Sebelum Memulai Proyek Website Bisnis", excerpt: "Tujuan, audiens, konten, dan alur konversi yang jelas membuat proses pembuatan website lebih efisien sejak awal.", date: "8 Desember 2026", category: "Website Bisnis", slug: "checklist-sebelum-proyek-website-bisnis",
+  },
+  {
+    id: "5", title: "Landing Page yang Efektif: Elemen Penting untuk Mengubah Pengunjung Menjadi Prospek", excerpt: "Landing page perlu menjawab kebutuhan pengunjung dengan pesan yang jelas, bukti kepercayaan, dan langkah berikutnya yang mudah dilakukan.", date: "8 Desember 2026", category: "Strategi Digital", slug: "elemen-landing-page-efektif",
+  },
 ];
 
 export const softwareHouseArticleDetails: Record<string, ArticleDetail> = {
@@ -212,5 +218,29 @@ export const softwareHouseArticleDetails: Record<string, ArticleDetail> = {
         text: "Tim Software House & Web Agency kami siap membantu memetakan kebutuhan digital Anda secara objektif — mulai dari website company profile yang elegan hingga pengembangan sistem web kustom sesuai alur operasional perusahaan.",
       },
     ],
+  },
+  "checklist-sebelum-proyek-website-bisnis": {
+    slug: "checklist-sebelum-proyek-website-bisnis", category: "Website Bisnis", readTime: "6 menit", date: "8 Desember 2026", title: "Checklist Sebelum Memulai Proyek Website Bisnis", subtitle: "Persiapan yang tepat membuat tim bisnis dan pengembang memiliki arah yang sama sebelum desain dan pengembangan dimulai.", author: { name: "Alexander", role: "Partner — Software House & Web Agency" },
+    content: [
+      { type: "paragraph", text: "Website yang baik dimulai dari keputusan bisnis, bukan sekadar pilihan desain. Sebelum proyek berjalan, pemilik bisnis perlu menyepakati tujuan dan informasi yang harus diterima pengunjung." },
+      { type: "heading", text: "Yang Perlu Disiapkan" },
+      { type: "list", items: ["Tujuan utama website: membangun kredibilitas, menghasilkan prospek, menjual produk, atau melayani pelanggan.", "Profil audiens dan pertanyaan utama yang perlu dijawab website.", "Daftar layanan, portofolio, testimoni, serta materi visual yang sudah tersedia.", "Alur tindakan pengunjung, misalnya menghubungi WhatsApp, mengisi formulir, atau membuat janji.", "Pihak internal yang berwenang memberi masukan dan persetujuan."] },
+      { type: "heading", text: "Tentukan Ukuran Keberhasilan" },
+      { type: "paragraph", text: "Pilih ukuran yang terkait dengan tujuan, seperti kualitas leads, jumlah konsultasi, atau kejelasan informasi bagi pelanggan. Hal ini membantu tim mengutamakan fitur dan halaman yang benar-benar bernilai." },
+      { type: "quote", text: "Website yang efektif menyelesaikan masalah pengunjung sekaligus mendukung tujuan bisnis yang terukur." },
+      { type: "paragraph", text: "Dengan brief yang rapi, proses desain, penulisan konten, dan pengembangan dapat berjalan lebih fokus serta lebih mudah dievaluasi bersama." },
+    ], tags: ["Website Bisnis", "Web Development", "Brief Website", "Web Agency Jakarta"],
+  },
+  "elemen-landing-page-efektif": {
+    slug: "elemen-landing-page-efektif", category: "Strategi Digital", readTime: "6 menit", date: "8 Desember 2026", title: "Landing Page yang Efektif: Elemen Penting untuk Mengubah Pengunjung Menjadi Prospek", subtitle: "Landing page yang terarah membantu calon pelanggan memahami penawaran dan mengambil tindakan tanpa harus mencari informasi ke banyak halaman.", author: { name: "Alexander", role: "Partner — Software House & Web Agency" },
+    content: [
+      { type: "paragraph", text: "Saat seseorang datang dari iklan, pencarian, atau media sosial, ia perlu memahami penawaran dalam beberapa detik pertama. Landing page memusatkan perhatian pada satu tujuan agar pesan dan tindakan berikutnya tidak bercampur." },
+      { type: "heading", text: "Elemen Utama Landing Page" },
+      { type: "list", items: ["Judul yang menjelaskan manfaat utama secara spesifik.", "Penjelasan singkat tentang masalah yang dibantu dan cara layanan bekerja.", "Bukti kepercayaan seperti portofolio, testimoni, sertifikasi, atau hasil yang relevan.", "Call to action yang jelas, misalnya konsultasi, demo, atau permintaan penawaran.", "Formulir atau kontak yang ringkas dan mudah digunakan di perangkat seluler."] },
+      { type: "heading", text: "Kurangi Hambatan untuk Bertindak" },
+      { type: "paragraph", text: "Hindari memasukkan terlalu banyak tujuan dalam satu halaman. Gunakan bahasa yang sederhana, jelaskan langkah berikutnya, dan uji apakah pengunjung dapat menemukan informasi inti tanpa harus menggulir terlalu jauh." },
+      { type: "quote", text: "Landing page yang baik tidak memaksa pengunjung; ia membuat keputusan berikutnya terasa jelas dan mudah." },
+      { type: "paragraph", text: "Setelah halaman tayang, tinjau perilaku pengunjung dan kualitas leads. Perbaikan kecil pada pesan, bukti, atau formulir dapat memberi dampak berarti pada konversi." },
+    ], tags: ["Landing Page", "Konversi", "Website Bisnis", "Strategi Digital"],
   },
 };

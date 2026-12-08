@@ -119,6 +119,12 @@ export const podcastArticles: Article[] = [
     category: "Bisnis",
     slug: "monetisasi-podcast-kerja-sama-sponsor",
   },
+  {
+    id: "14", title: "Membuat Kalender Konten Podcast yang Realistis", excerpt: "Kalender konten membantu podcaster menyiapkan topik, tamu, promosi, dan produksi tanpa kehilangan ritme.", date: "8 Desember 2026", category: "Strategi", slug: "kalender-konten-podcast-realistik",
+  },
+  {
+    id: "15", title: "Cara Menjaga Percakapan Podcast Tetap Natural", excerpt: "Persiapan yang tepat membuat host lebih siap mendengar, menggali cerita, dan menjaga episode tetap nyaman diikuti.", date: "8 Desember 2026", category: "Tips", slug: "menjaga-percakapan-podcast-natural",
+  },
 ];
 
 export const podcastArticleDetails: Record<string, ArticleDetail> = {
@@ -725,5 +731,29 @@ export const podcastArticleDetails: Record<string, ArticleDetail> = {
       },
     ],
     tags: ["Monetisasi", "Sponsor", "Podcast", "Bisnis Kreatif"],
+  },
+  "kalender-konten-podcast-realistik": {
+    slug: "kalender-konten-podcast-realistik", category: "Strategi", readTime: "5 menit", date: "8 Desember 2026", title: "Membuat Kalender Konten Podcast yang Realistis", subtitle: "Rencana yang realistis membantu tim podcast menjaga kualitas episode sekaligus memberi ruang untuk promosi dan evaluasi.", author: { name: "Tim Podcast Michael Huang", role: "Content & Production" },
+    content: [
+      { type: "paragraph", text: "Konsistensi podcast tidak hanya bergantung pada semangat merekam. Kalender konten membantu tim melihat rangkaian kerja dari penentuan topik sampai publikasi, sehingga jadwal tidak selalu ditentukan pada menit terakhir." },
+      { type: "heading", text: "Komponen Kalender yang Berguna" },
+      { type: "list", items: ["Tema atau tujuan setiap episode serta pendengar yang ingin dijangkau.", "Status calon tamu, waktu rekam, dan kebutuhan riset.", "Tenggat editing, persetujuan materi, serta jadwal tayang.", "Rencana potongan video, kutipan, dan materi promosi setelah episode rilis."] },
+      { type: "heading", text: "Sisakan Ruang untuk Perubahan" },
+      { type: "paragraph", text: "Jadwal yang baik tidak harus penuh. Beri jeda untuk revisi, tamu yang berhalangan, atau topik yang mendadak relevan. Lebih baik membuat target yang dapat dipenuhi daripada frekuensi tinggi yang berhenti setelah beberapa minggu." },
+      { type: "quote", text: "Kalender konten yang realistis membuat konsistensi terasa seperti sistem, bukan tekanan." },
+      { type: "paragraph", text: "Tinjau kalender setiap bulan dan gunakan data sederhana—topik, respons audiens, serta beban produksi—untuk memilih perbaikan pada periode berikutnya." },
+    ], tags: ["Podcast", "Kalender Konten", "Strategi Konten", "Produksi Podcast"],
+  },
+  "menjaga-percakapan-podcast-natural": {
+    slug: "menjaga-percakapan-podcast-natural", category: "Tips", readTime: "5 menit", date: "8 Desember 2026", title: "Cara Menjaga Percakapan Podcast Tetap Natural", subtitle: "Episode yang nyaman didengar lahir dari riset, struktur yang longgar, dan rasa ingin tahu yang tulus dari host.", author: { name: "Tim Podcast Michael Huang", role: "Content & Production" },
+    content: [
+      { type: "paragraph", text: "Pendengar dapat merasakan ketika percakapan hanya mengikuti daftar pertanyaan. Persiapan tetap penting, tetapi host perlu memberi ruang agar tamu dapat bercerita dengan caranya sendiri." },
+      { type: "heading", text: "Siapkan Peta, Bukan Naskah Kaku" },
+      { type: "list", items: ["Pelajari latar belakang tamu dan pilih beberapa tema utama.", "Susun pertanyaan pembuka yang ringan untuk membangun kenyamanan.", "Gunakan pertanyaan lanjutan berdasarkan jawaban, bukan sekadar pindah ke daftar berikutnya.", "Tandai poin penting yang perlu dirangkum sebelum episode selesai."] },
+      { type: "heading", text: "Dengarkan dengan Aktif" },
+      { type: "paragraph", text: "Host tidak perlu takut memberi jeda atau meminta contoh ketika jawaban masih umum. Respons yang benar-benar menanggapi cerita tamu membuat pendengar merasa diajak mengikuti percakapan, bukan mendengar wawancara formal." },
+      { type: "quote", text: "Percakapan yang natural bukan tanpa persiapan; ia adalah persiapan yang memberi ruang untuk mendengar." },
+      { type: "paragraph", text: "Setelah rekaman, catat momen yang terasa hidup dan pelajari polanya. Evaluasi kecil dari satu episode dapat membuat kemampuan host berkembang secara konsisten." },
+    ], tags: ["Podcast", "Wawancara", "Host Podcast", "Komunikasi"],
   },
 };

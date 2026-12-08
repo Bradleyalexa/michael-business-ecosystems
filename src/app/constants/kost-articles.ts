@@ -137,6 +137,12 @@ export const kostArticles: Article[] = [
     category: "Tips",
     slug: "deposit-kost-kesepakatan-pembayaran",
   },
+  {
+    id: "16", title: "Panduan Menjaga Keamanan Barang Pribadi di Kost", excerpt: "Kebiasaan sederhana membantu penghuni menjaga barang penting dan menciptakan lingkungan tinggal yang lebih aman.", date: "8 Desember 2026", category: "Keamanan", slug: "keamanan-barang-pribadi-di-kost",
+  },
+  {
+    id: "17", title: "Cara Beradaptasi di Minggu Pertama Tinggal di Kost", excerpt: "Ritme baru lebih mudah dijalani saat penghuni memahami fasilitas, aturan, dan cara membangun komunikasi yang baik.", date: "8 Desember 2026", category: "Tips", slug: "adaptasi-minggu-pertama-di-kost",
+  },
 ];
 
 export const kostArticleDetails: Record<string, ArticleDetail> = {
@@ -921,5 +927,29 @@ export const kostArticleDetails: Record<string, ArticleDetail> = {
       },
     ],
     tags: ["Deposit Kost", "Pembayaran", "Perjanjian Sewa", "Penghuni Kost"],
+  },
+  "keamanan-barang-pribadi-di-kost": {
+    slug: "keamanan-barang-pribadi-di-kost", category: "Keamanan", readTime: "5 menit", date: "8 Desember 2026", title: "Panduan Menjaga Keamanan Barang Pribadi di Kost", subtitle: "Keamanan hunian dibangun dari fasilitas yang baik dan kebiasaan penghuni yang saling menjaga.", author: { name: "Tim Gemini Koolkost", role: "Resident Experience" },
+    content: [
+      { type: "paragraph", text: "Kost adalah tempat beristirahat sekaligus menyimpan kebutuhan harian. Penghuni dapat membantu menjaga kenyamanan bersama dengan membangun kebiasaan keamanan yang sederhana dan konsisten." },
+      { type: "heading", text: "Kebiasaan yang Perlu Dijaga" },
+      { type: "list", items: ["Kunci kamar setiap kali keluar, termasuk saat hanya meninggalkan kamar sebentar.", "Simpan dokumen, uang, dan perangkat berharga di tempat yang tidak mudah terlihat.", "Jangan membagikan akses, kartu, atau kode pintu kepada orang yang tidak berkepentingan.", "Laporkan segera bila ada kunci, kartu akses, atau barang bersama yang hilang."] },
+      { type: "heading", text: "Bangun Komunikasi dengan Pengelola" },
+      { type: "paragraph", text: "Pahami prosedur menerima tamu, penggunaan area bersama, dan cara menghubungi pengelola saat ada keadaan yang tidak biasa. Dokumentasikan keluhan atau kerusakan secara jelas agar dapat ditindaklanjuti." },
+      { type: "quote", text: "Lingkungan yang aman terbentuk ketika setiap penghuni menjaga ruangnya sendiri sekaligus menghormati ruang orang lain." },
+      { type: "paragraph", text: "Sebelum menempati kost, tanyakan fasilitas keamanan dan aturan yang berlaku. Setelah tinggal, tetap waspada tanpa perlu mengorbankan hubungan baik dengan komunitas hunian." },
+    ], tags: ["Keamanan Kost", "Hunian", "Tips Kost", "Penghuni Kost"],
+  },
+  "adaptasi-minggu-pertama-di-kost": {
+    slug: "adaptasi-minggu-pertama-di-kost", category: "Tips", readTime: "5 menit", date: "8 Desember 2026", title: "Cara Beradaptasi di Minggu Pertama Tinggal di Kost", subtitle: "Minggu pertama menjadi kesempatan untuk mengenal hunian baru, membangun rutinitas, dan menyiapkan kebutuhan sehari-hari.", author: { name: "Tim Gemini Koolkost", role: "Resident Experience" },
+    content: [
+      { type: "paragraph", text: "Pindah ke kost membawa ritme baru, terutama bagi mahasiswa atau pekerja yang baru tinggal mandiri. Persiapan kecil di awal membantu masa adaptasi berjalan lebih nyaman." },
+      { type: "heading", text: "Prioritas di Hari-Hari Awal" },
+      { type: "list", items: ["Kenali akses masuk, fasilitas, aturan tamu, dan kontak pengelola.", "Periksa kondisi kamar lalu sampaikan catatan yang perlu ditindaklanjuti.", "Atur area tidur, kebersihan, dan penyimpanan agar rutinitas lebih mudah dijalankan.", "Cari tahu kebutuhan sekitar seperti laundry, transportasi, dan tempat makan."] },
+      { type: "heading", text: "Mulai dari Komunikasi yang Baik" },
+      { type: "paragraph", text: "Sapa penghuni lain secara wajar dan hormati privasi mereka. Bila berbagi ruang atau fasilitas, bicarakan kebiasaan dasar sejak awal agar semua pihak merasa nyaman." },
+      { type: "quote", text: "Hunian baru terasa lebih cepat menjadi rumah ketika rutinitas dan komunikasi mulai terbentuk." },
+      { type: "paragraph", text: "Tidak perlu menyelesaikan semua hal sekaligus. Buat daftar kebutuhan minggu pertama, lalu sesuaikan perlahan sampai kost mendukung aktivitas belajar, kerja, dan istirahat Anda." },
+    ], tags: ["Adaptasi Kost", "Tips Kost", "Hunian", "Mahasiswa"],
   },
 };

@@ -137,6 +137,12 @@ export const churchArticles: Article[] = [
     category: "Komunitas",
     slug: "komunitas-gereja-ramah-pendatang-baru",
   },
+  {
+    id: "16", title: "Menjaga Iman di Tengah Rutinitas yang Padat", excerpt: "Kesibukan tidak harus menjauhkan kita dari Tuhan. Kebiasaan kecil yang dilakukan dengan sadar dapat menjaga hati tetap terarah.", date: "8 Desember 2026", category: "Renungan", slug: "menjaga-iman-di-tengah-rutinitas",
+  },
+  {
+    id: "17", title: "Belajar Menguatkan Sesama dalam Komunitas Gereja", excerpt: "Kehadiran, doa, dan perhatian yang tulus dapat menjadi cara sederhana untuk saling menopang dalam perjalanan iman.", date: "8 Desember 2026", category: "Komunitas", slug: "menguatkan-sesama-dalam-komunitas-gereja",
+  },
 ];
 
 export const churchArticleDetails: Record<string, ArticleDetail> = {
@@ -952,5 +958,29 @@ export const churchArticleDetails: Record<string, ArticleDetail> = {
       },
     ],
     tags: ["Komunitas Gereja", "Keramahan", "Pelayanan", "Persekutuan"],
+  },
+  "menjaga-iman-di-tengah-rutinitas": {
+    slug: "menjaga-iman-di-tengah-rutinitas", category: "Renungan", readTime: "5 menit", date: "8 Desember 2026", title: "Menjaga Iman di Tengah Rutinitas yang Padat", subtitle: "Di tengah pekerjaan, studi, dan tanggung jawab keluarga, kita tetap dapat menyediakan ruang untuk mendengar dan merespons Tuhan.", author: { name: "Tim Pastoral Glory Ministry", role: "Ministry Care" },
+    content: [
+      { type: "paragraph", text: "Kesibukan sering membuat waktu terasa penuh sebelum hari dimulai. Hubungan dengan Tuhan tidak selalu dibangun lewat momen panjang, tetapi lewat kesediaan untuk hadir dan mengarahkan hati kepada-Nya di tengah rutinitas." },
+      { type: "heading", text: "Mulai dari Langkah yang Realistis" },
+      { type: "list", items: ["Sisihkan waktu singkat yang konsisten untuk berdoa dan membaca firman.", "Gunakan jeda perjalanan atau istirahat untuk mengucap syukur dan menata hati.", "Catat satu hal yang ingin direnungkan sepanjang hari.", "Beri ruang untuk beristirahat agar tubuh dan jiwa tidak terus-menerus terburu-buru."] },
+      { type: "heading", text: "Jangan Menjalani Sendiri" },
+      { type: "paragraph", text: "Komunitas membantu kita tetap bertumbuh ketika motivasi menurun. Bagikan pergumulan dengan orang yang dapat dipercaya dan izinkan mereka mendoakan Anda." },
+      { type: "quote", text: "Iman yang bertumbuh bukan selalu iman yang sibuk, melainkan iman yang kembali mengingat sumber kekuatannya." },
+      { type: "paragraph", text: "Mulailah dari satu kebiasaan sederhana minggu ini. Kesetiaan dalam hal kecil dapat menolong kita melihat kehadiran Tuhan dalam seluruh ritme hidup." },
+    ], tags: ["Renungan", "Iman", "Doa", "Kehidupan Rohani"],
+  },
+  "menguatkan-sesama-dalam-komunitas-gereja": {
+    slug: "menguatkan-sesama-dalam-komunitas-gereja", category: "Komunitas", readTime: "5 menit", date: "8 Desember 2026", title: "Belajar Menguatkan Sesama dalam Komunitas Gereja", subtitle: "Komunitas yang sehat memberi ruang untuk hadir, mendengar, dan bertumbuh bersama tanpa menghakimi.", author: { name: "Tim Pastoral Glory Ministry", role: "Ministry Care" },
+    content: [
+      { type: "paragraph", text: "Tidak semua orang yang hadir di gereja sedang berada dalam keadaan mudah. Kadang yang dibutuhkan bukan jawaban cepat, melainkan seseorang yang mau hadir, mendengar, dan mengingatkan bahwa ia tidak berjalan sendiri." },
+      { type: "heading", text: "Cara Sederhana untuk Menguatkan" },
+      { type: "list", items: ["Tanyakan kabar dengan tulus dan dengarkan tanpa buru-buru memberi penilaian.", "Berdoalah bersama bila orang tersebut bersedia.", "Tawarkan bantuan yang spesifik dan realistis, bukan janji yang sulit dijalankan.", "Jaga cerita pribadi yang dibagikan sebagai bentuk penghormatan dan kepercayaan."] },
+      { type: "heading", text: "Bertumbuh dalam Kepekaan" },
+      { type: "paragraph", text: "Menguatkan tidak berarti mengambil alih masalah orang lain. Kita dapat menemani, mengarahkan pada pertolongan yang tepat bila diperlukan, dan terus mengasihi dengan bijaksana." },
+      { type: "quote", text: "Komunitas menjadi kuat ketika setiap orang belajar memberi ruang bagi orang lain untuk didengar dan dipulihkan." },
+      { type: "paragraph", text: "Mulailah dari lingkaran terdekat: keluarga, kelompok kecil, atau teman pelayanan. Kehadiran yang konsisten sering menjadi kesaksian yang paling nyata." },
+    ], tags: ["Komunitas Gereja", "Pelayanan", "Persekutuan", "Kepedulian"],
   },
 };

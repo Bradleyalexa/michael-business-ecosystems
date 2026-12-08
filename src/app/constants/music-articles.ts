@@ -137,6 +137,12 @@ export const musicArticles: Article[] = [
     category: "Bisnis Musik",
     slug: "split-sheet-pembagian-hak-royalti",
   },
+  {
+    id: "16", title: "Persiapan Sebelum Sesi Rekaman Vokal", excerpt: "Persiapan lagu, kondisi suara, dan komunikasi dengan produser membantu sesi vokal berjalan lebih fokus dan efisien.", date: "8 Desember 2026", category: "Studio", slug: "persiapan-sebelum-sesi-rekaman-vokal",
+  },
+  {
+    id: "17", title: "Cara Memberi Brief Produksi Musik kepada Produser", excerpt: "Brief yang jelas membantu produser memahami arah lagu tanpa menghilangkan ruang kreatif dalam proses produksi.", date: "8 Desember 2026", category: "Produksi", slug: "brief-produksi-musik-untuk-produser",
+  },
 ];
 
 export const musicArticleDetails: Record<string, ArticleDetail> = {
@@ -899,6 +905,30 @@ export const musicArticleDetails: Record<string, ArticleDetail> = {
       },
     ],
     tags: ["Split Sheet", "Hak Cipta Musik", "Royalti", "Kolaborasi Musisi"],
+  },
+  "persiapan-sebelum-sesi-rekaman-vokal": {
+    slug: "persiapan-sebelum-sesi-rekaman-vokal", category: "Studio", readTime: "5 menit", date: "8 Desember 2026", title: "Persiapan Sebelum Sesi Rekaman Vokal", subtitle: "Sesi rekaman vokal lebih efektif ketika penyanyi datang dengan materi, energi, dan ekspektasi yang telah dipersiapkan.", author: { name: "Tim MH Music Production", role: "Recording & Production" },
+    content: [
+      { type: "paragraph", text: "Rekaman vokal bukan hanya tentang suara yang bagus pada hari itu. Persiapan sebelum masuk studio membantu penyanyi lebih fokus pada interpretasi dan mengurangi pengulangan yang tidak perlu." },
+      { type: "heading", text: "Checklist Sebelum Masuk Studio" },
+      { type: "list", items: ["Pelajari lirik, nada, dan bagian yang membutuhkan perhatian khusus.", "Siapkan referensi karakter vokal atau suasana lagu untuk didiskusikan.", "Jaga istirahat dan hidrasi sesuai kebutuhan tubuh Anda.", "Datang tepat waktu agar ada ruang untuk sound check dan pemanasan."] },
+      { type: "heading", text: "Komunikasikan Kebutuhan Anda" },
+      { type: "paragraph", text: "Sampaikan jika ada bagian yang ingin dicoba dengan gaya tertentu atau jika Anda membutuhkan arahan. Produser dan engineer dapat membantu memilih take yang paling kuat, tetapi keputusan kreatif lebih mudah diambil ketika arah lagu dipahami bersama." },
+      { type: "quote", text: "Take yang baik lahir dari persiapan teknis, tetapi juga dari rasa aman untuk bereksperimen." },
+      { type: "paragraph", text: "Setelah sesi selesai, simpan catatan perubahan lirik atau aransemen agar proses editing berikutnya tetap selaras dengan visi lagu." },
+    ], tags: ["Rekaman Vokal", "Studio Musik", "Produksi Musik", "Penyanyi"],
+  },
+  "brief-produksi-musik-untuk-produser": {
+    slug: "brief-produksi-musik-untuk-produser", category: "Produksi", readTime: "5 menit", date: "8 Desember 2026", title: "Cara Memberi Brief Produksi Musik kepada Produser", subtitle: "Brief yang ringkas dan terarah memudahkan produser menerjemahkan ide menjadi aransemen yang sesuai dengan identitas artis.", author: { name: "Tim MH Music Production", role: "Recording & Production" },
+    content: [
+      { type: "paragraph", text: "Setiap artis membawa cerita dan referensi yang berbeda. Brief produksi membantu menyatukan gambaran tentang emosi, pendengar, dan karakter lagu sebelum pengerjaan aransemen dimulai." },
+      { type: "heading", text: "Isi Brief yang Membantu" },
+      { type: "list", items: ["Demo lagu atau progresi dasar yang paling mendekati ide awal.", "Referensi karya untuk suasana, energi, atau struktur; jelaskan bagian yang Anda sukai.", "Pesan utama lagu dan pendengar yang ingin dijangkau.", "Elemen yang wajib ada serta batasan yang ingin dihindari.", "Target rilis dan tahapan feedback yang realistis."] },
+      { type: "heading", text: "Berikan Arah, Bukan Mengunci Proses" },
+      { type: "paragraph", text: "Referensi berguna untuk membangun bahasa yang sama, bukan untuk menyalin karya lain. Beri produser ruang mengusulkan pilihan musikal yang memperkuat lagu dan tetap diskusikan perubahan secara terbuka." },
+      { type: "quote", text: "Brief yang jelas memberi arah; kolaborasi yang baik memberi lagu kesempatan untuk berkembang." },
+      { type: "paragraph", text: "Simpan keputusan penting dari setiap tahap agar revisi lebih terarah. Dengan komunikasi yang rapi, waktu studio dapat digunakan untuk membuat pilihan kreatif terbaik." },
+    ], tags: ["Produksi Musik", "Produser Musik", "Aransemen", "Studio"],
   },
 };
 
