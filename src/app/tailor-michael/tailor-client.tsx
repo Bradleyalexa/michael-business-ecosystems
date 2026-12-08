@@ -11,19 +11,18 @@ import {
   Home,
   ExternalLink,
 } from "lucide-react";
-import {
-  ROOT_SITE_URL,
-  TAILOR_WHATSAPP_URL,
-  seoConfig,
-} from "@/config/seo-config";
+import { WHATSAPP_PHONE } from "@/app/constants/links";
+import { RelatedServices } from "@/shared/components/related-services";
 import {
   tailorServices,
   homeServiceSteps,
   tailorHighlights,
   tailorFaqs,
-  legalRootLinks,
-  ecosystemRootLinks,
-} from "@/constants/tailor";
+} from "@/app/constants/tailor";
+
+const TAILOR_WHATSAPP_URL = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(
+  "Halo MH Bespoke Tailor, saya ingin booking layanan home service ukur dan custom jas pria."
+)}`;
 
 export function TailorLandingPage() {
   const [formData, setFormData] = useState({
@@ -35,7 +34,7 @@ export function TailorLandingPage() {
   const handleBookingSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const message = `Halo MH Bespoke Tailor, saya ${formData.name} ingin booking home service ukur & custom ${formData.suitType} di area ${formData.area || "Jakarta"}.`;
-    const url = `https://wa.me/${seoConfig.whatsappNumber}?text=${encodeURIComponent(
+    const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(
       message
     )}`;
     window.open(url, "_blank");
@@ -270,7 +269,7 @@ export function TailorLandingPage() {
                   Chat WhatsApp Sekarang <ArrowRight className="w-4 h-4" />
                 </a>
                 <a
-                  href={`tel:${seoConfig.phone}`}
+                  href={`tel:+${WHATSAPP_PHONE}`}
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 border border-border hover:border-gold/50 text-foreground font-semibold rounded-xl text-sm transition-all"
                 >
                   <Phone className="w-4 h-4" /> Hubungi Kami
@@ -375,31 +374,7 @@ export function TailorLandingPage() {
         </div>
       </section>
 
-      {/* Ecosystem Links pointing to root michaelhuang.id */}
-      <section className="py-12 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-          <h2 className="font-display text-xl sm:text-2xl text-foreground">
-            Layanan Lainnya di Michael Huang Ecosystem
-          </h2>
-          <a
-            href={ROOT_SITE_URL}
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-gold hover:underline"
-          >
-            Kunjungi michaelhuang.id <ExternalLink className="w-3.5 h-3.5" />
-          </a>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          {[...legalRootLinks, ...ecosystemRootLinks].map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              className="px-3 py-1.5 text-sm rounded-lg border border-border bg-card text-muted-foreground hover:text-gold hover:border-gold/50 transition-colors"
-            >
-              {item.name}
-            </a>
-          ))}
-        </div>
-      </section>
+      <RelatedServices currentPath="/tailor-michael" />
     </div>
   );
 }

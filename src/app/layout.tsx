@@ -1,14 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans, Cinzel } from "next/font/google";
 import "./globals.css";
-import { seoConfig, generateOGMetadata } from "@/config/seo-config";
-import {
-  generateTailorBusinessSchema,
-  generateFAQSchema,
-} from "@/lib/structured-data";
-import { Navbar } from "@/components/navbar";
-import { Footer } from "@/components/footer";
-import { WhatsAppButton } from "@/components/whatsapp-button";
+import { seoConfig, generateOGMetadata, generateTwitterMetadata } from "@/config/seo-config";
+import { generateOrganizationSchema, generateWebsiteSchema, generatePersonSchema } from "@/lib/structured-data";
+import { StructuredData } from "@/shared/components/StructuredData";
+import { Navbar } from "@/shared/components/navbar";
+import { Footer } from "@/shared/components/footer";
+import { WhatsAppButton } from "@/shared/components/whatsapp-button";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   variable: "--font-sans",
@@ -23,19 +21,41 @@ const cinzel = Cinzel({
 });
 
 export const metadata: Metadata = {
-  title: seoConfig.siteName,
+  title: {
+    template: `%s | ${seoConfig.siteName}`,
+    default: seoConfig.siteName,
+  },
   description: seoConfig.description,
   metadataBase: new URL(seoConfig.siteUrl),
+
+  // Open Graph (Social Media)
+  openGraph: generateOGMetadata(
+    seoConfig.siteName,
+    seoConfig.description
+  ),
+
+  // Twitter Card
+  twitter: generateTwitterMetadata(
+    seoConfig.siteName,
+    seoConfig.description
+  ),
+
+  // Additional SEO metadata
   keywords: [...seoConfig.primaryKeywords],
-  alternates: {
-    canonical: seoConfig.siteUrl,
+  authors: [{ name: seoConfig.author.name, url: seoConfig.siteUrl }],
+  creator: seoConfig.author.name,
+  formatDetection: {
+    email: true,
+    telephone: true,
+    address: true,
   },
-  openGraph: generateOGMetadata(seoConfig.siteName, seoConfig.description),
-  twitter: {
-    card: "summary_large_image",
-    title: seoConfig.siteName,
-    description: seoConfig.description,
+
+  // Verification
+  verification: {
+    google: seoConfig.verification.google,
   },
+
+  // Robots
   robots: {
     index: true,
     follow: true,
@@ -47,11 +67,24 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+
+  // Icons
   icons: {
     icon: [{ url: "/images/logo-mich.ico", type: "image/x-icon" }],
+    shortcut: [{ url: "/images/logo-mich.ico", type: "image/x-icon" }],
     apple: [{ url: "/images/logo-mich.ico", type: "image/x-icon" }],
   },
+
+  // NOTE: no `alternates.canonical` here on purpose. A canonical set on the
+  // root layout is inherited by every child route, so any page that forgets to
+  // override it silently canonicalizes to the homepage. Each page declares its
+  // own canonical instead.
   manifest: "/manifest.json",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: seoConfig.siteName,
+  },
 };
 
 export const viewport: Viewport = {
@@ -68,24 +101,42 @@ export default function RootLayout({
   return (
     <html
       lang="id"
-      className={`${plusJakartaSans.variable} ${cinzel.variable} h-full antialiased dark`}
+      className={`${plusJakartaSans.variable} ${cinzel.variable} h-full antialiased`}
     >
       <head>
+        {/* Google Tag Manager */}
         <script
-          type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(generateTailorBusinessSchema()),
+            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer','${seoConfig.gtmId}');`,
           }}
         />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(generateFAQSchema()),
-          }}
-        />
+        {/* End Google Tag Manager */}
+        
+        {/* Structured Data - Organization Schema */}
+        <StructuredData data={generateOrganizationSchema()} />
+        {/* Structured Data - Website Schema */}
+        <StructuredData data={generateWebsiteSchema()} />
+        {/* Structured Data - Person Schema */}
+        <StructuredData data={generatePersonSchema()} />
+        
+        {/* Preconnect for performance */}
         <meta name="theme-color" content="#d4af37" />
       </head>
       <body className="min-h-full flex flex-col">
+        {/* Google Tag Manager (noscript) */}
+        <noscript>
+          <iframe
+            src={`https://www.googletagmanager.com/ns.html?id=${seoConfig.gtmId}`}
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
+        {/* End Google Tag Manager (noscript) */}
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

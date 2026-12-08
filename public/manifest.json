@@ -1,7 +1,7 @@
 {
-  "name": "MH Bespoke Tailor — Home Service Custom Jas Pria",
-  "short_name": "MH Tailor",
-  "description": "Jasa home service pembuatan dan custom jas pria bespoke di Jakarta.",
+  "name": "Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D.",
+  "short_name": "Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D.",
+  "description": "Official website of Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D. - Notaris, PPAT, Legal Consulting, and Ministry.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a0a0a",
@@ -11,6 +11,18 @@
       "src": "/images/logo-mich.ico",
       "sizes": "any",
       "type": "image/x-icon"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }

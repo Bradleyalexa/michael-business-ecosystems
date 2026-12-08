@@ -34,6 +34,66 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async redirects() {
+    return [
+      {
+        source: "/",
+        has: [{ type: "host", value: "tailor.michaelhuang.id" }],
+        destination: "https://business.michaelhuang.id/tailor-michael",
+        permanent: true,
+      },
+      {
+        source: "/tailor/:path*",
+        destination: "/tailor-michael/:path*",
+        permanent: true,
+      },
+      {
+        source: "/gereja/:path*",
+        destination: "/glory-ministry-church/:path*",
+        permanent: true,
+      },
+      {
+        source: "/warteg/:path*",
+        destination: "/warteg-gemini/:path*",
+        permanent: true,
+      },
+      {
+        source: "/kost/:path*",
+        destination: "/kost-gemini-koolkost/:path*",
+        permanent: true,
+      },
+      {
+        source: "/podcast/:path*",
+        destination: "/podcast-michael/:path*",
+        permanent: true,
+      },
+      {
+        source: "/music/:path*",
+        destination: "/musik-production-michael/:path*",
+        permanent: true,
+      },
+      {
+        source: "/musik/:path*",
+        destination: "/musik-production-michael/:path*",
+        permanent: true,
+      },
+      {
+        source: "/software-house/:path*",
+        destination: "/software-house-michael/:path*",
+        permanent: true,
+      },
+      {
+        source: "/web-agency/:path*",
+        destination: "/software-house-michael/:path*",
+        permanent: true,
+      },
+      {
+        source: "/mh-aesthetic-clinic/:path*",
+        destination: "/mh-clinic/:path*",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
